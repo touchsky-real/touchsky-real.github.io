@@ -1,5 +1,5 @@
 ---
-title: Semi-supervised domain adaptation
+title: 半监督领域适应
 date: 2026-04-13 17:15:14
 tags: 深度学习
 ---
@@ -60,7 +60,7 @@ $$-\log 0.7$$
 
 ## 熵最小化
 
-**熵最小化**(entropy loss minimization)，就是：**通过最小化预测熵，让模型对样本的预测更“自信”。**
+**熵最小化**(entropy loss minimization)就是**通过最小化预测熵，让模型对样本的预测更“自信”。**
 
 对目标域样本 $x_t$，分类器输出类别概率 $p(y|x_t)$。
 熵一般写成：
