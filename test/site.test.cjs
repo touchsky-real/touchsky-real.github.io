@@ -13,7 +13,8 @@ test('generated home page uses the custom domain, not example.com', () => {
 test('deployment article, math markup and custom domain survive generation', () => {
   const article = fs.readFileSync(path.join(root, 'public/2026/03/01/deploy-blog-with-github-action/index.html'), 'utf8')
   assert.match(article, /Hexo 自动化部署/)
-  const tensor = fs.readFileSync(path.join(root, 'public/2025/04/26/tensor-operation/index.html'), 'utf8')
-  assert.match(tensor, /katex/)
+  const tensor = fs.readFileSync(path.join(root, 'public/2025/04/10/deeplearning-note-part2/index.html'), 'utf8')
+  assert.match(tensor, /<span[^>]+class=["']?katex(?:["'\s>])/)
+  assert.match(tensor, /<math\b/)
   assert.equal(fs.readFileSync(path.join(root, 'public/CNAME'), 'utf8').trim(), 'tech.touchsky.site')
 })
